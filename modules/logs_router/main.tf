@@ -5,7 +5,7 @@
 module "logs_routing_policy" {
   for_each   = { for target in var.targets : target.target_name => target if !target.skip_logs_routing_auth_policy }
   source     = "terraform-ibm-modules/s2s-auth/ibm"
-  version    = "2.3.1"
+  version    = "2.3.16"
   enable_cbr = false
   service_map = {
     "logs_router_to_cloud_logs" = {

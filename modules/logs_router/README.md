@@ -87,7 +87,7 @@ You need the following permissions to run this module.
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_logs_routing_policy"></a> [logs\_routing\_policy](#module\_logs\_routing\_policy) | terraform-ibm-modules/s2s-auth/ibm | 2.3.1 |
+| <a name="module_logs_routing_policy"></a> [logs\_routing\_policy](#module\_logs\_routing\_policy) | terraform-ibm-modules/s2s-auth/ibm | 2.3.16 |
 
 ### Resources
 
