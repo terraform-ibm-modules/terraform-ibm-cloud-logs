@@ -140,7 +140,7 @@ module "buckets" {
   }
   depends_on = [time_sleep.wait_for_authorization_policy[0]]
   source     = "terraform-ibm-modules/cos/ibm//modules/buckets"
-  version    = "11.2.14"
+  version    = "11.2.15"
   bucket_configs = [
     {
       bucket_name              = local.data_bucket_name
